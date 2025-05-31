@@ -360,6 +360,7 @@ ng test
 1. Make sure pc have docker-compose.yml file
 2. Open docker desktop
 3. Open terminal and navigate to folder include of docker-compose.yml
+   
 4.Build the Docker image:
 ```bash
 docker pull edison0208/food-ecommerce-frontend:latest
