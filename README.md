@@ -369,7 +369,7 @@ docker pull edison0208/food-ecommerce-frontend:latest
 ```bash
 docker-compose up -d
 ```
-6. Search localhost:4200 on website for frontend
+6. Search localhost:4200 on website for frontend #no need to open backend manually, already configure in docker-compose.yml, make sure docker-compose yml for backend also available
 7. Stop the image:
 ```bash
 docker-compose down
