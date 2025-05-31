@@ -322,9 +322,22 @@ Add Category Page
 
 ## References (Not less than 10)
 
+1. Dutonde, P. D., Mamidwar, S. S., Korvate, M. S., Bafna, S., & Shirbhate, D. D. (2022). Website developmemt technologies: A review. Int. J. Res. Appl. Sci. Eng. Technol, 10(1), 359-366. https://d1wqtxts1xzle7.cloudfront.net/78949753/Website_Development_Technologies-libre.pdf?1642410104=&response-content-disposition=inline%3B+filename%3DWebsite_Developmemt_Technologies_A_Revie.pdf&Expires=1748712737&Signature=fjFpVNgXzSLVN~9WyvUtSvTLyHQGKEArJxSvWvpCYx0pDW2ahYA5Y5kEsl1ftu0SdBlmrGUKEtUjWIj1LJ~B~RfrLUA-5TymnKjqtH3rSJcdSOYw0ttyH1wnNS8BeTa0gB7Vd~-GWZPSXeqgV9hySYpqc2t-e~fJQVZ68vt8H~ptEsQFpaEYE8Rw2BOCqjyNTRMsJQ1He7nLlLrNXxVRN77s60E8wjY7b74Gw7C~MMuDMGO2ShojI4C973hZxPDGEUtU3dbLbfY-dVg~uwNDJhDEMuuaNP8qftV9cHCqy4uK3-awda5id~El0jO6erNFfTJWocbXbpwVn66yGgQquw__&Key-Pair-Id=APKAJLOHF5GGSLRBV4ZA
+2. W3C. (2023). Web content accessibility guidelines (WCAG) 2.2. World Wide Web Consortium. https://www.w3.org/TR/WCAG22/
+3. Johnson, L. (2023). Optimizing web performance with lazy loading. Web.dev. https://web.dev/articles/lazy-loading/
+4. de Amorim, G. C., & Canedo, E. D. (2025). Micro-Frontend Architecture in Software Development: A Systematic Mapping Study. https://www.scitepress.org/Papers/2025/131958/131958.pdf
+5. Kuparinen, S. (2023). Improving web performance by optimizing cascading style sheets (CSS): literature review and empirical findings. Helsinki University Library, 1(2). https://helda.helsinki.fi/server/api/core/bitstreams/694695cf-1bdf-4432-b255-f68d6bdb4b76/content
+6. Batoon, J. A., & Calizon, J. M. (2025). Comparative Review for the Edges among JS Frameworks: Angular vs React in Web Application Development. International Journal of Multidisciplinary: Applied Business and Education Research, 6(5), 2386-2400. https://www.ijmaberjournal.org/index.php/ijmaber/article/view/2369/1389
+7. Ekpobimi, H. O., Kandekere, R. C., & Fasanmade, A. A. (2024). Conceptual framework for enhancing front-end web performance: Strategies and best practices. Global Journal of Advanced Research and Reviews, 2(1), 099-107. https://gsjournals.com/gjarr/sites/default/files/GJARR-2024-0032.pdf
+8. Vatsa, H., Verma, H., Pathak, M., & Dixit, S. K. (2024). OPTIMIZING WEB PERFORMANCE: A REVIEW OF CURRENT TECHNIQUES. https://ijaconline.com/wp-content/uploads/2024/07/S.-K-Dixit-NCASCE-3.0-17.pdf
+9. Kodali, N. (2024). Tailwind CSS Integration in Angular: A Technical Overview. International Journal of Innovative Research in Science Engineering and Technology, 13(16652), 10-15680. https://www.researchgate.net/profile/Nikhil-Kodali-2/publication/384940494_Tailwind_CSS_Integration_in_Angular_A_Technical_Overview/links/670f5200a1a8fb46747d46ee/Tailwind-CSS-Integration-in-Angular-A-Technical-Overview.pdf
+10. Cincovic, J., Delcev, S., & Draskovic, D. (2019). Architecture of web applications based on Angular Framework: A Case Study. methodology, 7(7), 254-259. https://www.eventiotic.com/eventiotic/files/Papers/URL/df6b5054-816e-4bee-b983-663fb87be2cd.pdf
+11. Sultan, M. (2017, November). Angular and the trending frameworks of mobile and web-based platform technologies: A comparative analysis. In Proc. Future Technologies Conference (pp. 928-936). https://mohamed-sultan.com/paper/128_Paper_264-Angular_and_the_Trending_Frameworks_of_Mobile.pdf
+12. Bhaskar, A., & Manjunath, A. E. (2020). An interpretation and anatomization of angular: A google web framework. International Research Journal of Engineering and Technology (IRJET), 7(05), 7613-7619. https://d1wqtxts1xzle7.cloudfront.net/64617493/IRJET-V7I51471-libre.pdf?1602068206=&response-content-disposition=inline%3B+filename%3DIRJET_An_Interpretation_and_Anatomizatio.pdf&Expires=1748713850&Signature=UkEZf2nvUG5saKTPzH99uVnbO~gik9nOj9gkdDI-p5v9MAkJQS1yutJVsNAOLQtSOPI00NbvtYooNiLCtBAiXCdatGm208FfINpDxMojvLAf4Awwb1bZj~PdKknQYvFPa4W0T~nqjK-73qt2wYkqrpYVyQt3Q7znyKvSeq0~PZceOhdTVeXY0Y9kow5fnVR-zfaRDhbiMLbrMx7zvbcTHfSxSrVFazlKJPBW3LnjEz6LCR8X04xs3qdhLH~sKTo6Rvb8gy0SifGMz7iAD2NL6fn9lbR5FNW4-02wXwkRqjdHyHfd-~cL4Q1F0FuFtwgHrwvXycLZKCZNG9zkojrvmw__&Key-Pair-Id=APKAJLOHF5GGSLRBV4ZA
+    
 # Food E-commerce Frontend
 
-This is the frontend application for the Food E-commerce system built with Angular.
+This is the frontend application for the Food E-commerce system built with Angular. 
 
 ## Prerequisites
 
