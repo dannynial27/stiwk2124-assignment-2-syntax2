@@ -1,0 +1,18 @@
+services:
+  frontend:
+    image: edison0208/food-ecommerce-frontend:latest
+    ports:
+      - "4200:80"
+    networks:
+      - app-network
+
+  backend:
+    image: edison0208/ecommerce-app:latest
+    ports:
+      - "8080:8080"
+    networks:
+      - app-network
+
+networks:
+  app-network:
+    driver: bridge

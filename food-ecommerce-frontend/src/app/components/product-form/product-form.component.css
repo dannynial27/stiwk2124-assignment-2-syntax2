@@ -1,0 +1,182 @@
+:host {
+  display: block;
+}
+
+.container {
+  max-width: 1200px;
+  margin-left: auto;
+  margin-right: auto;
+  padding: 2rem 1rem;
+  min-height: 100vh; /* Ensure full viewport height */
+  display: flex; /* Use Flexbox */
+  align-items: center; /* Vertically center */
+  justify-content: center; /* Horizontally center */
+  background-color: #f3f4f6; /* Light gray background for contrast */
+}
+
+.text-3xl {
+  font-size: 1.875rem;
+}
+
+.font-bold {
+  font-weight: 700;
+}
+
+.text-gray-800 {
+  color: #1f2937;
+}
+
+.mb-8 {
+  margin-bottom: 2rem;
+}
+
+.max-w-lg {
+  max-width: 48rem;
+  width: 100%; /* Ensure it takes full width within the container */
+}
+
+.mb-4 {
+  margin-bottom: 1rem;
+}
+
+.block {
+  display: block;
+}
+
+.text-sm {
+  font-size: 0.875rem;
+}
+
+.font-medium {
+  font-weight: 500;
+}
+
+.text-gray-700 {
+  color: #374151;
+}
+
+.mt-1 {
+  margin-top: 0.25rem;
+}
+
+.w-full {
+  width: 100%;
+}
+
+.rounded-md {
+  border-radius: 0.375rem;
+}
+
+.border-gray-300 {
+  border: 1px solid #d1d5db;
+}
+
+.shadow-sm {
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.05);
+}
+
+.focus\:border-orange-500:focus {
+  border-color: #f97316;
+}
+
+.focus\:ring-orange-500:focus {
+  box-shadow: 0 0 0 3px rgba(249, 115, 22, 0.5);
+}
+
+.text-red-500 {
+  color: #ef4444;
+}
+
+.bg-yellow-50 {
+  background-color: #fefcbf;
+}
+
+.border-yellow-200 {
+  border: 1px solid #fef08a;
+}
+
+.rounded-lg {
+  border-radius: 0.5rem;
+}
+
+.p-4 {
+  padding: 1rem;
+}
+
+.text-yellow-700 {
+  color: #a16207;
+}
+
+.mt-2 {
+  margin-top: 0.5rem;
+}
+
+.text-yellow-600 {
+  color: #ca8a04;
+}
+
+.flex {
+  display: flex;
+}
+
+.gap-4 {
+  gap: 1rem;
+}
+
+.bg-blue-500 {
+  background-color: #3b82f6;
+}
+
+.hover\:bg-blue-600:hover {
+  background-color: #2563eb;
+}
+
+.text-white {
+  color: #fff;
+}
+
+.px-4 {
+  padding-left: 1rem;
+  padding-right: 1rem;
+}
+
+.py-2 {
+  padding-top: 0.5rem;
+  padding-bottom: 0.5rem;
+}
+
+.disabled\:opacity-50:disabled {
+  opacity: 0.5;
+}
+
+.disabled\:cursor-not-allowed:disabled {
+  cursor: not-allowed;
+}
+
+.bg-gray-500 {
+  background-color: #6b7280;
+}
+
+.hover\:bg-gray-600:hover {
+  background-color: #4b5563;
+}
+
+/* New styles for the card wrapper */
+.form-card {
+  background-color: #ffffff;
+  padding: 1.5rem; /* Increased padding for better spacing */
+  border-radius: 0.5rem;
+  box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05); /* Subtle shadow */
+  width: 100%;
+  max-width: 32rem; /* Adjusted for a more compact form */
+}
+
+/* Responsive adjustments */
+@media (max-width: 640px) {
+  .max-w-lg {
+    max-width: 100%;
+  }
+  .form-card {
+    padding: 1rem; /* Reduce padding on small screens */
+  }
+}

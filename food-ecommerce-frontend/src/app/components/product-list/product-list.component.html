@@ -1,0 +1,85 @@
+<div class="container mx-auto px-4 py-8">
+  <!-- Header and Filters -->
+  <div class="flex flex-col sm:flex-row justify-between items-center mb-8 gap-4">
+    <h1 class="text-3xl font-bold text-gray-800">Products</h1>
+    <div class="flex gap-4">
+      <!-- Search Input -->
+      <input
+        type="text"
+        placeholder="Search by name..."
+        (input)="onSearch($event)"
+        class="w-full sm:w-64 px-4 py-2 rounded-md border border-gray-300 focus:outline-none focus:ring-2 focus:ring-blue-500"
+      />
+      <!-- Category Dropdown -->
+      <select
+        (change)="onCategoryChange($event)"
+        class="w-full sm:w-40 px-4 py-2 rounded-md border border-gray-300 focus:outline-none focus:ring-2 focus:ring-blue-500"
+      >
+        <option value="">All Categories</option>
+        <option *ngFor="let category of getUniqueCategories()" [value]="category">
+          {{ category }}
+        </option>
+      </select>
+      <!-- Add New Product Button -->
+      <a routerLink="/products/add" class="inline-flex items-center gap-2 bg-blue-500 hover:bg-blue-600 text-white px-6 py-2 rounded-full shadow-lg transition font-semibold">
+        <i class="fas fa-plus"></i> Add New Product
+      </a>
+    </div>
+  </div>
+
+  <!-- Product Grid -->
+  <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-8">
+    <div *ngFor="let product of getPaginatedProducts()" class="bg-white rounded-lg shadow-md p-4 flex flex-col">
+      <!-- Product Info -->
+      <h3 class="font-semibold text-lg text-gray-800 mb-1">{{ product.name }}</h3>
+      <p class="text-gray-500 text-sm mb-2">{{ product.description }}</p>
+
+      <!-- Category -->
+  <div class="mb-2">
+  <span class="inline-block bg-gray-200 rounded-full px-2 py-1 text-sm font-semibold text-gray-700">
+    {{ product.categoryName || 'Uncategorized' }}
+  </span>
+  </div>
+
+      <!-- Price and Availability -->
+      <div class="flex items-center justify-between mb-4">
+        <span class="text-orange-500 font-bold text-xl">{{ product.price | currency }}</span>
+        <span [class]="product.stockQuantity > 0 ? 'text-green-500' : 'text-red-500'">
+          {{ product.stockQuantity > 0 ? 'In Stock' : 'Out of Stock' }}
+        </span>
+      </div>
+
+      <!-- Actions -->
+      <div class="flex gap-2 mt-auto">
+        <a *ngIf="product.id !== undefined" [routerLink]="['/products', product.id, 'edit']" 
+           class="flex-1 bg-blue-500 hover:bg-blue-600 text-white text-center py-1 rounded-md font-medium transition">
+          Edit
+        </a>
+        <button *ngIf="product.id !== undefined" (click)="deleteProduct(product.id)" 
+                class="flex-1 bg-red-500 hover:bg-red-600 text-white py-1 rounded-md font-medium transition">
+          Delete
+        </button>
+        <span *ngIf="product.id === undefined" class="text-red-600">ID missing</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Pagination Controls -->
+  <div class="flex justify-between items-center mt-8">
+    <button (click)="previousPage()" 
+            [disabled]="currentPage === 1" 
+            class="bg-blue-500 hover:bg-blue-600 text-white px-4 py-2 rounded-md transition"
+            [class.opacity-50]="currentPage === 1" 
+            [class.cursor-not-allowed]="currentPage === 1">
+      Previous
+    </button>
+    <span class="text-gray-800 font-medium">Page {{ currentPage }} of {{ totalPages }}</span>
+    <button (click)="nextPage()" 
+            [disabled]="currentPage === totalPages" 
+            class="bg-blue-500 hover:bg-blue-600 text-white px-4 py-2 rounded-md transition"
+            [class.opacity-50]="currentPage === totalPages" 
+            [class.cursor-not-allowed]="currentPage === totalPages">
+      Next
+    </button>
+  </div>
+</div>
