@@ -51,6 +51,9 @@ QurbaMart : E-commerce Platform for Qurba Food Industries
        The Angular frontend completes the digital transformation of Qurba Food Industries’ e-commerce platform. It provides a modern, scalable, and efficient interface for daily operations, laying the groundwork for future features like authentication and online             ordering.
 
 ## Link for Docker Image
+```
+https://hub.docker.com/r/edison0208/food-ecommerce-frontend
+```
 
 ## Instructions on how to run the Docker.
 
