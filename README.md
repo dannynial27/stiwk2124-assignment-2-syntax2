@@ -357,14 +357,21 @@ ng test
 
 ## Docker Instructions
 
-1. Build the Docker image:
+1. Make sure pc have docker-compose.yml file
+2. Open docker desktop
+3. Open terminal and navigate to folder include of docker-compose.yml
+4.Build the Docker image:
 ```bash
-docker build -t food-ecommerce-frontend .
+docker pull edison0208/food-ecommerce-frontend:latest
 ```
-
-2. Run the container:
+5. Run the image:
 ```bash
-docker run -p 4200:80 food-ecommerce-frontend
+docker-compose up -d
+```
+6. Search localhost:4200 on website for frontend
+7. Stop the image:
+```bash
+docker-compose down
 ```
 
 ## Features
